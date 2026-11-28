@@ -306,7 +306,7 @@ work — depend on it. It also carries reusable analysis instruments to bring to
 ### Where to find judge models (the registry)
 
 Trained localization judges are published to a **shared, persistent, non-versioned
-registry** — default **`/mnt/d/binaural-models/registry/`** (a 4 TB drive outside
+registry** — default **`~/data/binaural-models/registry/`** (a directory outside
 every worktree, so it survives branch switches), override with
 **`$JUDGE_MODEL_REGISTRY`** (binaural-localization honours the same var). **Never
 guess which `saved_model/*.keras` to use** — resolve the best validated judge from the
