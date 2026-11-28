@@ -16,7 +16,7 @@ set -euo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 DST="${1:-${WLBS_WIN_DIR:-/mnt/c/Users/ibarz/WLBS-Engine}}"
 TARGET_TRIPLE="x86_64-pc-windows-msvc"
-: "${CARGO_TARGET_DIR:=$([ -d /mnt/d ] && echo /mnt/d/cargo-target || echo "$REPO/target")}"
+: "${CARGO_TARGET_DIR:=$REPO/target}"
 export CARGO_TARGET_DIR
 
 cd "$REPO"
